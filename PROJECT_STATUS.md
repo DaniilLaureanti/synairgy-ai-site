@@ -2,14 +2,14 @@
 
 Updated: 2026-12-05. Canonical development handoff.
 
-<!-- progress-state {"checkpoint":"20261205T113922897405Z-cecc65b22734","source_digest":"018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865"} -->
+<!-- progress-state {"checkpoint":"20261205T114052822920Z-34400a4f8774","source_digest":"018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865"} -->
 
 ## Current task
 
-Implemented and locally verified: comprehensive cybersecurity and AI security
-services on the marketing home page and AI & Automation Lab. Ready to publish
-through the existing GitHub Pages pipeline from main baseline
-`61d341e2ceb3f58ec0b95edc6674ccb5945814ea`.
+Completed and published: comprehensive cybersecurity and AI security services
+on the marketing home page and AI & Automation Lab. Product commit
+`e3ca21d106fca4a4555422dd1962a3e704cc1c83` deployed successfully; both CI
+workflows passed. Reviewed local and published tree hashes match.
 
 ## Acceptance criteria
 
@@ -42,17 +42,19 @@ through the existing GitHub Pages pipeline from main baseline
 
 ## Next step
 
-Publish the reviewed source through the GitHub connection with an expected-head
-ref update. Inspect the resulting Pages and both CI workflows and record their
-identifiers and final outcomes before handoff.
+No implementation work remains for this request. Fetch main and run
+`python scripts/progress.py resume` before new work. Investigate custom-domain
+access separately if needed; do not infer a failed Pages deployment from this
+environment's domain access error or change DNS without a specific task.
 
 ## Blockers and questions
 
 - No content or implementation blocker. Services use a manually agreed scope and
   individual estimate. This task advertises services and performs no client scan.
-- In the preceding task direct custom-domain browsing returned
-  ERR_HTTP2_PROTOCOL_ERROR and HTTP 503; supported preview and Pages worked.
-  Direct custom-domain rendering has not been reverified in this task.
+- Direct custom-domain HTTP verification returned 503 again in this task.
+  Supported browser preview worked and Pages deployment succeeded. Direct
+  public-domain rendering remains unverified from this environment; no DNS or
+  hosting configuration was changed.
 - Business runtime/Render/Telegram state was not inspected; marketing publication
   is not evidence that the commercial Lead Engine is running.
 
@@ -71,16 +73,26 @@ Current source: `018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba342025286
   content width equal to scroll width; security and deliverable grids stack.
   Mobile menu opens and closes when selecting the security navigation item.
 - Existing public contact href matches shared configuration. No message was sent.
-- Local engine/tooling suites were not rerun because runtime/tooling were unchanged;
-  existing automatic CI will execute its configured checks on publication.
+- Local engine/tooling suites were not rerun because runtime/tooling were unchanged.
+  Published commit CI passed: Development continuity `47515593225` and
+  SynAirgy Lead Engine `47515593259` (configured engine/site job).
+- Pages build/deployment run `47515592901` completed successfully for product commit
+  `e3ca21d106fca4a4555422dd1962a3e704cc1c83`. Published tree
+  `05f91a98c079473be8366517e5dce78922d4e2d2` exactly matches the local reviewed tree.
+  This final status/journal update does not change the validated source digest.
 
 ## External operations
 
 - Repository: https://github.com/DaniilLaureanti/synairgy-ai-site
-- Working branch: `codex/security-services`; expected main baseline
-  `61d341e2ceb3f58ec0b95edc6674ccb5945814ea`.
-- Pending: publish verified security offer through existing main/Pages; remote
-  commit and workflow IDs are not yet assigned. Preserve any concurrent changes.
+- Completed expected-head publication from main
+  `61d341e2ceb3f58ec0b95edc6674ccb5945814ea` to product commit
+  `e3ca21d106fca4a4555422dd1962a3e704cc1c83`; fetched into a clean local main.
+- Completed Pages: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47515592901
+- Completed continuity CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47515593225
+- Completed engine/site CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47515593259
+- No unresolved product publication operation. A following metadata-only handoff
+  commit may trigger ordinary CI/Pages on identical product sources; inspect by
+  HEAD if needed rather than confusing it with the verified product runs.
 - Prior completed publication: local AI product Pages run `47514562218`;
   final metadata Pages `47514753180`, continuity `47514753888`, engine/site
   `47514753820` all succeeded.
