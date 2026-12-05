@@ -1,0 +1,56 @@
+.local-ai-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: 2rem;
+  align-items: start;
+}
+.local-ai .section-kicker,
+.local-ai .eyebrow,
+.local-ai .label,
+.local-ai .num,
+.local-ai .meta-pill,
+.local-ai .chip {
+  font-size: .875rem;
+}
+.local-ai-copy { min-width: 0; }
+.local-ai-panel { padding: 1.75rem; }
+.local-ai-panel h3 { margin-top: 1rem; }
+.local-ai-features {
+  display: grid;
+  gap: 1.1rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+}
+.local-ai-features li {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.local-ai-features b { display: block; margin-bottom: .35rem; }
+.local-ai-features span { color: var(--muted); }
+.local-ai-note {
+  color: var(--soft);
+  padding: 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: rgba(90, 242, 95, .04);
+}
+.local-ai .local-ai-note { color: var(--soft); margin-bottom: 0; }
+.local-ai-note strong { color: var(--accent); }
+.local-ai .card h3 { margin-top: 1rem; }
+.local-ai-budget { margin-top: 2rem; }
+.local-ai-budget h3 { margin-bottom: .75rem; }
+.local-ai-budget p { margin-bottom: 0; }
+.local-ai-contact { margin-top: 1.5rem; }
+.local-ai-contact p { color: var(--muted); max-width: 46rem; }
+.brief .brief-contact { font-size: 1rem; color: var(--muted); }
+.builder .choice,
+.builder .choice-group label,
+.brief pre { font-size: .875rem; }
+@media (max-width: 980px) {
+  .local-ai-intro { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .local-ai-panel { padding: 1.25rem; }
+  .local-ai .hero-actions > a { width: 100%; }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "20261205T112529131725Z-3fe502a3ab80",
+  "kind": "checkpoint",
+  "at": "2026-12-05T11:25:29.131725+00:00",
+  "source": {
+    "digest": "df8ffc712b5a2cf7dbf92abd6ef86c44ea24e6fa9a0edbfd4935f46cd392cbaa",
+    "scope": "worktree",
+    "head": "8343133f76e342344d71d5c48530cd3b30e68ed3"
+  },
+  "task": "Add local AI hardware and setup services",
+  "summary": [
+    "Desktop preview verified the new home block, detailed Lab link, local-AI preset, equipment and uncensored selections, clipboard success and public-contact href. Improved brief readability."
+  ],
+  "next_step": "Verify 390px responsive layout and menu, rerun checks after typography change, then publish.",
+  "decisions": [],
+  "blockers": [],
+  "external_operations": [],
+  "checks": []
+}

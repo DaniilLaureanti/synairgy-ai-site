@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "20261205T112625770443Z-39a4766a3f5c",
+  "kind": "check-start",
+  "at": "2026-12-05T11:26:25.770443+00:00",
+  "source": {
+    "digest": "df8ffc712b5a2cf7dbf92abd6ef86c44ea24e6fa9a0edbfd4935f46cd392cbaa",
+    "scope": "worktree",
+    "head": "8343133f76e342344d71d5c48530cd3b30e68ed3"
+  },
+  "check": "site",
+  "python": "3.12.16",
+  "platform": "linux"
+}

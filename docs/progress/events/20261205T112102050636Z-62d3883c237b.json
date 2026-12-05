@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "20261205T112102050636Z-62d3883c237b",
+  "kind": "checkpoint",
+  "at": "2026-12-05T11:21:02.050636+00:00",
+  "source": {
+    "digest": "0f4688e6e3552a3b7ab4e90277a417c419146b070b40e0b2dbf3d0379cad0e15",
+    "scope": "worktree",
+    "head": "8343133f76e342344d71d5c48530cd3b30e68ed3"
+  },
+  "task": "Add local AI hardware and setup services",
+  "summary": [
+    "Recovered clean source and existing handoff; scoped a manually quoted offering within AI and Automation Lab in ADR 0002."
+  ],
+  "next_step": "Implement the home and Lab sections, extend the brief choices, then check and publish through existing Pages.",
+  "decisions": [
+    "docs/decisions/0002-local-ai-service-offering.md"
+  ],
+  "blockers": [],
+  "external_operations": [],
+  "checks": []
+}

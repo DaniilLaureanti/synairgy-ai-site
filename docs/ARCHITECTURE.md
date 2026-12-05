@@ -12,6 +12,7 @@ root [AGENTS.md](../AGENTS.md) and [PROJECT_STATUS.md](../PROJECT_STATUS.md).
 - `assets/css/base.css` — reset, accessibility, responsive media and reduced-motion rules.
 - `assets/css/components.css` — shared navigation and reusable UI behavior.
 - `assets/css/components/work-showcase.css` — reusable responsive video portfolio block.
+- `assets/css/components/local-ai.css` — local AI service presentation shared by home and AI Lab.
 - `brand-system.css` — the existing SynAirgy visual language for home, Film & Visual and AI pages.
 - `assets/css/pages/` — page-specific exceptions only.
 - `assets/js/config.js` — the single source for routes, contacts and social links.

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "20261205T112338099482Z-83d141bce33f",
+  "kind": "checkpoint",
+  "at": "2026-12-05T11:23:38.099482+00:00",
+  "source": {
+    "digest": "99e938152c9d21ffeaee33e80062e45ac8371aa33b782183a53ac22fdd229cbd",
+    "scope": "worktree",
+    "head": "8343133f76e342344d71d5c48530cd3b30e68ed3"
+  },
+  "task": "Add local AI hardware and setup services",
+  "summary": [
+    "Implemented prominent home offering, six detailed service scopes, budget explanation, contact links and local AI project-brief presets; ADR 0002 keeps the new service manually quoted."
+  ],
+  "next_step": "Run site and architecture checks and supported browser preview before committing and publishing.",
+  "decisions": [
+    "Retain the three laboratories, existing prices and business runtime; reuse existing Instagram contact."
+  ],
+  "blockers": [],
+  "external_operations": [],
+  "checks": []
+}
