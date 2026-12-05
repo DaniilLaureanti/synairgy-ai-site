@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "20261205T113636093086Z-e3564e2c2149",
+  "kind": "checkpoint",
+  "at": "2026-12-05T11:36:36.093086+00:00",
+  "source": {
+    "digest": "018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865",
+    "scope": "worktree",
+    "head": "61d341e2ceb3f58ec0b95edc6674ccb5945814ea"
+  },
+  "task": "Add comprehensive cybersecurity and AI security services",
+  "summary": [
+    "Implemented prominent home block, detailed six-part security offer, report/fix/retest deliverables, model-threat explainer and audit/cleanup brief presets."
+  ],
+  "next_step": "Run site/architecture checks and verify desktop/narrow layouts, navigation, presets and clipboard before publication.",
+  "decisions": [],
+  "blockers": [],
+  "external_operations": [],
+  "checks": []
+}

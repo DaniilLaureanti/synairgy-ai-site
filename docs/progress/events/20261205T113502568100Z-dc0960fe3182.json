@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "20261205T113502568100Z-dc0960fe3182",
+  "kind": "checkpoint",
+  "at": "2026-12-05T11:35:02.568100+00:00",
+  "source": {
+    "digest": "19074533b032f8ca4d6b8313fc1c3b7ac81413efcf89a3d1d7db4686bca8559b",
+    "scope": "worktree",
+    "head": "61d341e2ceb3f58ec0b95edc6674ccb5945814ea"
+  },
+  "task": "Add comprehensive cybersecurity and AI security services",
+  "summary": [
+    "Recovered clean published main; scoped a manual security offering and concrete AI threat categories in ADR 0003 using OWASP and Hugging Face references."
+  ],
+  "next_step": "Implement prominent home/detail security sections and existing project-builder options.",
+  "decisions": [
+    "docs/decisions/0003-cybersecurity-service-offering.md"
+  ],
+  "blockers": [],
+  "external_operations": [],
+  "checks": []
+}

@@ -8,7 +8,13 @@ document.addEventListener("DOMContentLoaded", () => {
     output: document.getElementById("aiBrief"),
     copyButton: document.getElementById("copyAi"),
     status: document.getElementById("aiOk"),
-    format: ({ primary, extras }) => `SYNAIRGY · AI & AUTOMATION LAB\n\nЧто строим / настраиваем: ${primary}\nДополнения / интеграции: ${extras.length ? extras.join(", ") : "обсудить после разбора"}\n\nЗадачи и ожидаемый результат: ____________________\nЧто уже есть (ПК / GPU / RAM / сервисы): ____________________\nБюджет (оборудование / работы): ____________________\nСрок / приоритет: ____________________\n\nНужна консультация и индивидуальный расчёт.`
+    format: ({ primary, extras }) => {
+      const security = ["Кибербезопасность / аудит", "Очистка / восстановление"].includes(primary);
+      const context = security
+        ? "Системы и версии (ПК / сайт / сервер / модель): ____________________\nЧто произошло / какие симптомы: ____________________\nЧто нужно проверить или восстановить: ____________________"
+        : "Задачи и ожидаемый результат: ____________________\nЧто уже есть (ПК / GPU / RAM / сервисы): ____________________";
+      return `SYNAIRGY · AI & AUTOMATION LAB\n\nЗадача / услуга: ${primary}\nДополнения / интеграции: ${extras.length ? extras.join(", ") : "обсудить после разбора"}\n\n${context}\nБюджет: ____________________\nСрок / приоритет: ____________________\n\nНужна консультация и индивидуальный расчёт.`;
+    }
   });
   document.querySelectorAll("[data-ai-preset]").forEach((link) => {
     link.addEventListener("click", () => {

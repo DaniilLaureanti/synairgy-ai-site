@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "20261205T113922897405Z-cecc65b22734",
+  "kind": "checkpoint",
+  "at": "2026-12-05T11:39:22.897405+00:00",
+  "source": {
+    "digest": "018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865",
+    "scope": "worktree",
+    "head": "61d341e2ceb3f58ec0b95edc6674ccb5945814ea"
+  },
+  "task": "Publish verified cybersecurity and AI security offer",
+  "summary": [
+    "Home/detail security sections, threat explanation, audit/cleanup presets, copy and narrow layouts verified; site and architecture checks passed on current sources."
+  ],
+  "next_step": "Publish reviewed source against expected main 61d341e2ceb3f58ec0b95edc6674ccb5945814ea and inspect CI/Pages outcomes.",
+  "decisions": [
+    "Manual scoped audit/remediation/retest offer; ADR 0003 distinguishes model-file malware, backdoors and prompt/agent threats."
+  ],
+  "blockers": [],
+  "external_operations": [
+    "Pending existing GitHub Pages publication; remote commit and workflow IDs not yet assigned."
+  ],
+  "checks": [
+    {
+      "run_id": "20261205T113636185203Z-45d1114409d8",
+      "check": "site",
+      "outcome": "passed"
+    },
+    {
+      "run_id": "20261205T113636358660Z-e8a3f7e7bcc3",
+      "check": "architecture",
+      "outcome": "passed"
+    }
+  ]
+}

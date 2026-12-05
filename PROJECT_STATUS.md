@@ -2,93 +2,88 @@
 
 Updated: 2026-12-05. Canonical development handoff.
 
-<!-- progress-state {"checkpoint":"20261205T112914730013Z-eadfb0d68f34","source_digest":"df8ffc712b5a2cf7dbf92abd6ef86c44ea24e6fa9a0edbfd4935f46cd392cbaa"} -->
+<!-- progress-state {"checkpoint":"20261205T113922897405Z-cecc65b22734","source_digest":"018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865"} -->
 
 ## Current task
 
-Completed and published: local AI hardware, setup and maintenance services on
-the marketing home page and AI & Automation Lab. Product commit
-`2e38ad7ce045f792aeb52e88faa613aae05e60f0`; existing Pages and both CI workflows
-completed successfully.
+Implemented and locally verified: comprehensive cybersecurity and AI security
+services on the marketing home page and AI & Automation Lab. Ready to publish
+through the existing GitHub Pages pipeline from main baseline
+`61d341e2ceb3f58ec0b95edc6674ccb5945814ea`.
 
 ## Acceptance criteria
 
-- Prominent home-page entry and navigation to a detailed local AI offering.
-- Equipment selection, assembly and upgrades; setup on existing PCs or AI servers.
-- Open/uncensored models, interfaces, documents, agents, creative workloads,
-  optimization and maintenance, selected for the client's budget and use case.
-- Existing brand and responsive layouts, working project brief and public contact.
-- Individual estimate separating equipment and work; no invented service prices.
-- Publish the reviewed source through the existing GitHub Pages pipeline and
-  record actual check/deployment results.
+- Prominent home navigation/action and a dedicated security offer in AI Lab.
+- Audit/pentest, model supply chain/backdoors, AI red teaming, agent/RAG/MCP
+  security, malware cleanup, recovery, hardening and maintenance.
+- Concrete deliverables: prioritized findings, agreed fixes and repeat testing.
+- Scoped assessment and individual quote; no guarantee of finding every unknown
+  model defect or cleaning arbitrary model weights, no invented certification.
+- Working audit/cleanup brief presets, responsive branding, appropriate checks
+  and verified existing Pages publication.
 
 ## Completed
 
-- Recovered a clean main at `8343133f76e342344d71d5c48530cd3b30e68ed3` and read
-  instructions, architecture, prior checkpoint, check catalog and CI setup.
-- Added the home-page local AI navigation/action, updated AI Lab card and a
-  prominent two-column service introduction in the established green/dark theme.
-- Added a detailed Lab section covering hardware, setup, open/uncensored models,
-  RAG/agents, image/voice/video workloads and maintenance, plus budget guidance.
-- Extended the existing project builder with local AI and maintenance choices,
-  equipment/uncensored options, budget/hardware prompts, a working preset link,
-  copy feedback and the existing public Instagram contact.
-- Kept the three laboratories, public URLs, existing prices and business runtime.
-  ADR: `docs/decisions/0002-local-ai-service-offering.md`.
-- Existing shared development-handoff implementation remains intact (PR #5,
-  merged as `903aa69b193725bd5243311c1f160f1630116e9a`).
+- Recovered clean published main and prior checkpoint; no unknown checks or stale
+  handoff. Python 3.12 and Node 24 remain the existing local toolchain.
+- Added home cybersecurity navigation, action, AI Lab card copy and a prominent
+  two-column security introduction in the established dark/green style.
+- Added six detailed service scopes: audit/pentest; model files/weights/loaders;
+  behavioral red teaming; agents/MCP/RAG; malware cleanup; recovery/hardening.
+- Added report/fix/retest deliverables and an expandable explanation translating
+  the owner's term "neurovirus" into concrete threat types and scoped checks.
+- Added audit/cleanup request presets and security extras. Security briefs request
+  systems/versions/symptoms; ordinary/local-AI briefs retain equipment/task prompts.
+- Terminology checked against primary OWASP/Hugging Face references; see ADR
+  `docs/decisions/0003-cybersecurity-service-offering.md`.
+- Prior local AI offer remains published (product commit `2e38ad7ce045f792aeb52e88faa613aae05e60f0`,
+  handoff `61d341e2ceb3f58ec0b95edc6674ccb5945814ea`). Three laboratories, routes,
+  pricing and business runtime remain intact.
 
 ## Next step
 
-No implementation work remains for this request. For further work fetch main and
-run `python scripts/progress.py resume`. If direct public access is investigated,
-check custom-domain availability separately; do not redeploy the identical source
-or change DNS solely because this environment could not open the domain.
+Publish the reviewed source through the GitHub connection with an expected-head
+ref update. Inspect the resulting Pages and both CI workflows and record their
+identifiers and final outcomes before handoff.
 
 ## Blockers and questions
 
-- No content or implementation blocker. New service scope is individually quoted.
-- Direct custom-domain browsing returned ERR_HTTP2_PROTOCOL_ERROR before and
-  after publication; an independent HTTP request returned 503. Supported preview
-  worked and Pages deployment succeeded. Direct public-domain rendering remains
-  unverified from this environment; no DNS/hosting configuration was changed.
-- Cloud business runtime/Render/Telegram state was not inspected in this task.
-  Marketing publication does not establish a running Lead Engine service.
+- No content or implementation blocker. Services use a manually agreed scope and
+  individual estimate. This task advertises services and performs no client scan.
+- In the preceding task direct custom-domain browsing returned
+  ERR_HTTP2_PROTOCOL_ERROR and HTTP 503; supported preview and Pages worked.
+  Direct custom-domain rendering has not been reverified in this task.
+- Business runtime/Render/Telegram state was not inspected; marketing publication
+  is not evidence that the commercial Lead Engine is running.
 
 ## Verification
 
-Current source: `df8ffc712b5a2cf7dbf92abd6ef86c44ea24e6fa9a0edbfd4935f46cd392cbaa`.
+Current source: `018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865`.
 
-- Source-bound site check passed: run `20261205T112625770443Z-39a4766a3f5c`.
-- Source-bound architecture check passed: run `20261205T112625928907Z-072984bc550d`.
-- Node 24 syntax check and git whitespace checks passed.
-- Changed pages have unique IDs and valid local asset/anchor targets.
-- Browser preview: home action opens the detailed section; local AI request link
-  selects the correct builder type; hardware and uncensored options appear in
-  the brief; copy reports success; contact href matches the shared configuration.
-- Desktop visual review and narrow 390px-frame review passed; inner content width
-  375px equals scroll width on both pages. Home/detail grids collapse to one column.
-  Mobile menu opens and closes when selecting the new local AI navigation item.
-- Engine behavior was not changed; local engine/tooling suites were not rerun.
-  Published commit CI completed successfully: Development continuity run
-  `47514562918` and SynAirgy Lead Engine run `47514562968` (engine/site job).
-- GitHub Pages run `47514562218` completed successfully, including build, deploy
-  and report-build-status jobs. Published tree `b714497fe7af929a8284a16007128d06c45455c0`
-  exactly matches the reviewed local tree. This final handoff only changes status
-  and journal; the validated product source fingerprint remains unchanged.
+- Source-bound site passed: `20261205T113636185203Z-45d1114409d8`.
+- Source-bound architecture passed: `20261205T113636358660Z-e8a3f7e7bcc3`.
+- Node syntax and git whitespace checks passed.
+- Changed pages: unique IDs, all local assets/anchors and every brief preset passed.
+- Browser preview: home/detail navigation, six service scopes, expandable threat
+  explanation, audit and cleanup preset selection, combined security options,
+  clipboard success and unchanged local-AI brief mode verified.
+- Desktop and 390px-frame visual review passed. Both narrow pages have 375px
+  content width equal to scroll width; security and deliverable grids stack.
+  Mobile menu opens and closes when selecting the security navigation item.
+- Existing public contact href matches shared configuration. No message was sent.
+- Local engine/tooling suites were not rerun because runtime/tooling were unchanged;
+  existing automatic CI will execute its configured checks on publication.
 
 ## External operations
 
 - Repository: https://github.com/DaniilLaureanti/synairgy-ai-site
-- Completed: compare-and-swap publication to main from baseline
-  `8343133f76e342344d71d5c48530cd3b30e68ed3` to product commit
-  `2e38ad7ce045f792aeb52e88faa613aae05e60f0`. Fetched main into a clean local checkout.
-- Completed Pages: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47514562218
-- Completed continuity CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47514562918
-- Completed engine/site CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47514562968
-- No unresolved product publication operation. A following metadata-only handoff
-  commit may trigger ordinary CI/Pages on identical product sources; inspect by
-  its HEAD if needed rather than confusing it with the specifically verified runs.
+- Working branch: `codex/security-services`; expected main baseline
+  `61d341e2ceb3f58ec0b95edc6674ccb5945814ea`.
+- Pending: publish verified security offer through existing main/Pages; remote
+  commit and workflow IDs are not yet assigned. Preserve any concurrent changes.
+- Prior completed publication: local AI product Pages run `47514562218`;
+  final metadata Pages `47514753180`, continuity `47514753888`, engine/site
+  `47514753820` all succeeded.
 - No messages, new infrastructure, payments, DNS or commercial runtime changes.
 
 ## Business continuation after this task
