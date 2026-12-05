@@ -13,8 +13,8 @@
     <circle cx="450" cy="350" r="50" fill="#FF5F00" opacity="0.2" />
     
     <!-- Text -->
-    <text x="300" y="150" font-family="Arial" font-size="40" font-weight="bold" fill="#FFFFFF" text-anchor="middle">AI-АВТОМАТИЗАЦИЯ</text>
-    <text x="300" y="200" font-family="Arial" font-size="40" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ДЛЯ БИЗНЕСА</text>
+    <text x="300" y="150" font-family="Arial" font-size="40" font-weight="bold" fill="#FFFFFF" text-anchor="middle">AI AUTOMATION</text>
+    <text x="300" y="200" font-family="Arial" font-size="40" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FOR BUSINESS</text>
     
     <!-- Icons -->
     <text x="100" y="300" font-family="Arial" font-size="40" fill="#FFFFFF" text-anchor="middle">💡</text>

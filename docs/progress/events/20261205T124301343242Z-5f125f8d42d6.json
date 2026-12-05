@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "20261205T124301343242Z-5f125f8d42d6",
+  "kind": "checkpoint",
+  "at": "2026-12-05T12:43:01.343242+00:00",
+  "source": {
+    "digest": "5be9258bcac65b2f03998f941c5b8fae19416e34abad8fd7872aa38b106787b3",
+    "scope": "worktree",
+    "head": "8224c2fa711dd0b0680d7c7adaeacae0a6b955fb"
+  },
+  "task": "Translate entire public site and repair HTTPS",
+  "summary": [
+    "Recovered clean source and inventoried static/dynamic Russian copy. GitHub Pages tool endpoint is unsupported; browser settings require sign-in. Screenshot shows HTTPS unsupported warning."
+  ],
+  "next_step": "Translate public pages and dynamic strings, verify and publish, then complete authenticated Pages/DNS repair.",
+  "decisions": [
+    "docs/decisions/0004-english-site-and-https.md"
+  ],
+  "blockers": [],
+  "external_operations": [],
+  "checks": []
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "20261205T125520566967Z-c3f37a2352a8",
+  "kind": "checkpoint",
+  "at": "2026-12-05T12:55:20.566967+00:00",
+  "source": {
+    "digest": "f43c9e830b2de2c0606aea7f4e17ffae7909805e1648f8049de0be766e89ab04",
+    "scope": "worktree",
+    "head": "8224c2fa711dd0b0680d7c7adaeacae0a6b955fb"
+  },
+  "task": "Publish complete English public site; finish HTTPS administration",
+  "summary": [
+    "All static/dynamic public copy translated and verified. Site/architecture, JS syntax, local links, prices/IDs and browser QA passed. HTTPS requires authenticated Pages administration."
+  ],
+  "next_step": "Publish reviewed English tree, verify CI/Pages, then sign in and inspect custom-domain HTTPS settings.",
+  "decisions": [
+    "docs/decisions/0004-english-site-and-https.md"
+  ],
+  "blockers": [],
+  "external_operations": [
+    "Pending: English source Pages publication; remote commit/run IDs not yet assigned.",
+    "Pending: GitHub Pages settings sign-in for HTTPS repair; no TLS/DNS setting has changed."
+  ],
+  "checks": [
+    {
+      "run_id": "20261205T125416110230Z-b82dda462cc9",
+      "check": "site",
+      "outcome": "passed"
+    },
+    {
+      "run_id": "20261205T125416262881Z-0458ec4188fb",
+      "check": "architecture",
+      "outcome": "passed"
+    }
+  ]
+}

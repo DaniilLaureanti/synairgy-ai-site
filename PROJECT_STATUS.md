@@ -2,101 +2,85 @@
 
 Updated: 2026-12-05. Canonical development handoff.
 
-<!-- progress-state {"checkpoint":"20261205T114052822920Z-34400a4f8774","source_digest":"018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865"} -->
+<!-- progress-state {"checkpoint":"20261205T125520566967Z-c3f37a2352a8","source_digest":"f43c9e830b2de2c0606aea7f4e17ffae7909805e1648f8049de0be766e89ab04"} -->
 
 ## Current task
 
-Completed and published: comprehensive cybersecurity and AI security services
-on the marketing home page and AI & Automation Lab. Product commit
-`e3ca21d106fca4a4555422dd1962a3e704cc1c83` deployed successfully; both CI
-workflows passed. Reviewed local and published tree hashes match.
+English public-site conversion is implemented and browser-verified, ready to
+publish. HTTPS warning repair remains pending authenticated Pages administration.
+Baseline main: `8224c2fa711dd0b0680d7c7adaeacae0a6b955fb`.
 
 ## Acceptance criteria
 
-- Prominent home navigation/action and a dedicated security offer in AI Lab.
-- Audit/pentest, model supply chain/backdoors, AI red teaming, agent/RAG/MCP
-  security, malware cleanup, recovery, hardening and maintenance.
-- Concrete deliverables: prioritized findings, agreed fixes and repeat testing.
-- Scoped assessment and individual quote; no guarantee of finding every unknown
-  model defect or cleaning arbitrary model weights, no invented certification.
-- Working audit/cleanup brief presets, responsive branding, appropriate checks
-  and verified existing Pages publication.
+- English across home, Sound, Film & Visual and AI Lab, including metadata,
+  accessible labels, service descriptions, modals, calculators and copied briefs.
+- Preserve service IDs, prices, packages and existing route/interaction behavior.
+- Legacy English URL redirects to the current site instead of old branding.
+- Appropriate public-language/mixed-content tests and verified Pages publication.
+- Diagnose and repair custom-domain HTTPS; verify actual settings/certificate and
+  HTTP redirect, or record the exact authentication/provider blocker.
 
 ## Completed
 
-- Recovered clean published main and prior checkpoint; no unknown checks or stale
-  handoff. Python 3.12 and Node 24 remain the existing local toolchain.
-- Added home cybersecurity navigation, action, AI Lab card copy and a prominent
-  two-column security introduction in the established dark/green style.
-- Added six detailed service scopes: audit/pentest; model files/weights/loaders;
-  behavioral red teaming; agents/MCP/RAG; malware cleanup; recovery/hardening.
-- Added report/fix/retest deliverables and an expandable explanation translating
-  the owner's term "neurovirus" into concrete threat types and scoped checks.
-- Added audit/cleanup request presets and security extras. Security briefs request
-  systems/versions/symptoms; ordinary/local-AI briefs retain equipment/task prompts.
-- Terminology checked against primary OWASP/Hugging Face references; see ADR
-  `docs/decisions/0003-cybersecurity-service-offering.md`.
-- Prior local AI offer remains published (product commit `2e38ad7ce045f792aeb52e88faa613aae05e60f0`,
-  handoff `61d341e2ceb3f58ec0b95edc6674ccb5945814ea`). Three laboratories, routes,
-  pricing and business runtime remain intact.
+- Recovered clean main, saved checkpoint and architecture. No unknown checks.
+- Translated static and dynamic public copy across all main pages, Sound service
+  data, microphone descriptions, cart, modals, toasts, visual/AI/security briefs,
+  accessible labels, metadata, legacy canvas text and SVG text.
+- Set English document language. Legacy index-en.html redirects to current home.
+  Sound numeric prices use English currency formatting; numeric values are intact.
+- Added regression checks for English public copy, document language, mixed
+  content, valid brief presets and the legacy route. ADR 0004 records the decision.
+- Existing local AI/cybersecurity offers and three-lab visual identity retained.
 
 ## Next step
 
-No implementation work remains for this request. Fetch main and run
-`python scripts/progress.py resume` before new work. Investigate custom-domain
-access separately if needed; do not infer a failed Pages deployment from this
-environment's domain access error or change DNS without a specific task.
+Publish the reviewed English source through the existing GitHub connection,
+verify Pages/CI, then complete browser authentication for Pages settings and
+inspect custom-domain certificate/HTTPS enforcement. Finish independent work
+before requesting the missing authenticated step.
 
 ## Blockers and questions
 
-- No content or implementation blocker. Services use a manually agreed scope and
-  individual estimate. This task advertises services and performs no client scan.
-- Direct custom-domain HTTP verification returned 503 again in this task.
-  Supported browser preview worked and Pages deployment succeeded. Direct
-  public-domain rendering remains unverified from this environment; no DNS or
-  hosting configuration was changed.
-- Business runtime/Render/Telegram state was not inspected; marketing publication
-  is not evidence that the commercial Lead Engine is running.
+- GitHub connector cannot access the Pages settings API endpoint. Browser Pages
+  settings show logged-out GitHub/404 with a Sign in link. GitHub CLI is installed
+  but has no authenticated account. No credential was read or copied.
+- Local DNS resolution failed in this environment and the web reader could not
+  retrieve public DNS JSON. These are inspection limits, not verified DNS facts.
+- The user screenshot shows Chrome reporting that synairgy.ai does not support a
+  secure connection. Do not bypass the warning or weaken TLS validation.
+- HTTPS is not yet fixed or verified; no Pages, DNS or certificate setting changed.
 
 ## Verification
 
-Current source: `018c6475aa4eeb847af6508dae477d8899de369ad9468dff64dfba3420252865`.
+Current source: `f43c9e830b2de2c0606aea7f4e17ffae7909805e1648f8049de0be766e89ab04`.
 
-- Source-bound site passed: `20261205T113636185203Z-45d1114409d8`.
-- Source-bound architecture passed: `20261205T113636358660Z-e8a3f7e7bcc3`.
-- Node syntax and git whitespace checks passed.
-- Changed pages: unique IDs, all local assets/anchors and every brief preset passed.
-- Browser preview: home/detail navigation, six service scopes, expandable threat
-  explanation, audit and cleanup preset selection, combined security options,
-  clipboard success and unchanged local-AI brief mode verified.
-- Desktop and 390px-frame visual review passed. Both narrow pages have 375px
-  content width equal to scroll width; security and deliverable grids stack.
-  Mobile menu opens and closes when selecting the security navigation item.
-- Existing public contact href matches shared configuration. No message was sent.
-- Local engine/tooling suites were not rerun because runtime/tooling were unchanged.
-  Published commit CI passed: Development continuity `47515593225` and
-  SynAirgy Lead Engine `47515593259` (configured engine/site job).
-- Pages build/deployment run `47515592901` completed successfully for product commit
-  `e3ca21d106fca4a4555422dd1962a3e704cc1c83`. Published tree
-  `05f91a98c079473be8366517e5dce78922d4e2d2` exactly matches the local reviewed tree.
-  This final status/journal update does not change the validated source digest.
+- Source-bound site passed: `20261205T125416110230Z-b82dda462cc9`.
+- Source-bound architecture passed: `20261205T125416262881Z-0458ec4188fb`.
+- JS syntax and git whitespace checks passed. All public HTML IDs and local
+  asset/anchor references passed. Public source check finds no Cyrillic in
+  HTML/JS/CSS/SVG and rejects HTTP asset URLs.
+- Compared pre/post Sound data in isolated Node contexts: service IDs and numeric
+  prices, package prices/selections and microphone models/groups are identical.
+- Browser: Sound service modal, two-service cart (EUR 60 + EUR 250 = EUR 310),
+  English request/copy feedback and microphone search passed. Visual choices and
+  copied brief passed. AI audit/cleanup/local-AI modes and English copy passed.
+- Legacy index-en.html redirects to current English home. Home and Sound narrow
+  390px frames have 375px content/scroll width and no visible Russian copy.
+- Local engine/tooling suites not rerun because runtime/tooling were unchanged;
+  existing automatic CI will execute its configured checks on publication.
 
 ## External operations
 
 - Repository: https://github.com/DaniilLaureanti/synairgy-ai-site
-- Completed expected-head publication from main
-  `61d341e2ceb3f58ec0b95edc6674ccb5945814ea` to product commit
-  `e3ca21d106fca4a4555422dd1962a3e704cc1c83`; fetched into a clean local main.
-- Completed Pages: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47515592901
-- Completed continuity CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47515593225
-- Completed engine/site CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47515593259
-- No unresolved product publication operation. A following metadata-only handoff
-  commit may trigger ordinary CI/Pages on identical product sources; inspect by
-  HEAD if needed rather than confusing it with the verified product runs.
-- Prior completed publication: local AI product Pages run `47514562218`;
-  final metadata Pages `47514753180`, continuity `47514753888`, engine/site
-  `47514753820` all succeeded.
-- No messages, new infrastructure, payments, DNS or commercial runtime changes.
+- Working branch: `codex/english-site-https`; expected main baseline
+  `8224c2fa711dd0b0680d7c7adaeacae0a6b955fb`.
+- Pending: publish English source through existing main/Pages; remote commit/run
+  IDs not assigned yet. Preserve concurrent changes with an expected-head update.
+- Pending: authenticated Pages administration at
+  https://github.com/DaniilLaureanti/synairgy-ai-site/settings/pages
+- Prior security offer product `e3ca21d106fca4a4555422dd1962a3e704cc1c83`;
+  Pages `47515592901`, continuity `47515593225`, engine/site `47515593259` passed.
+- No messages, new infrastructure, payments or commercial runtime changes.
 
 ## Business continuation after this task
 

@@ -6,5 +6,5 @@ document.addEventListener("DOMContentLoaded", () => createChoiceBuilder({
   output: document.getElementById("visualBrief"),
   copyButton: document.getElementById("copyVisual"),
   status: document.getElementById("visualOk"),
-  format: ({ primary, extras }) => `SYNAIRGY · FILM & VISUAL LAB\n\nФормат: ${primary}\nДополнительно: ${extras.length ? extras.join(", ") : "обсудить после задачи"}\n\nЦель / идея: ____________________\nПлощадка / формат: ____________________\nСрок: ____________________\n\nНужна консультация по структуре проекта.`
+  format: ({ primary, extras }) => `SYNAIRGY · FILM & VISUAL LAB\n\nFormat: ${primary}\nExtras: ${extras.length ? extras.join(", ") : "to discuss after reviewing the brief"}\n\nGoal / idea: ____________________\nPlatform / format: ____________________\nTimeline: ____________________\n\nI would like advice on the project plan.`
 }));

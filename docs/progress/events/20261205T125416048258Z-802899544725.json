@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "20261205T125416048258Z-802899544725",
+  "kind": "checkpoint",
+  "at": "2026-12-05T12:54:16.048258+00:00",
+  "source": {
+    "digest": "f43c9e830b2de2c0606aea7f4e17ffae7909805e1648f8049de0be766e89ab04",
+    "scope": "worktree",
+    "head": "8224c2fa711dd0b0680d7c7adaeacae0a6b955fb"
+  },
+  "task": "Publish complete English public site; HTTPS repair pending sign-in",
+  "summary": [
+    "Desktop and narrow browser QA passed. Sound service/modal/cart and copied enquiry, microphone search, visual brief, AI/security/cleanup briefs and legacy redirect use English; prices/IDs/package selections preserved."
+  ],
+  "next_step": "Run final checks, publish reviewed English source, then sign in to Pages administration for HTTPS repair.",
+  "decisions": [],
+  "blockers": [],
+  "external_operations": [],
+  "checks": []
+}

@@ -97,7 +97,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             // Here you would typically send the form data to a server
             // For demonstration, we'll just show an alert
-            alert('Спасибо за ваше сообщение! Мы свяжемся с вами в ближайшее время.');
+            alert('Thank you for your message! We will get back to you soon.');
             
             // Reset form
             contactForm.reset();

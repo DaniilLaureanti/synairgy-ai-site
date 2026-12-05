@@ -1,6 +1,6 @@
 export function createChoiceBuilder({ singleRoot, multiRoot, output, copyButton, status, format }) {
   const render = () => {
-    const primary = singleRoot.querySelector(".active")?.dataset.value ?? "Не выбран";
+    const primary = singleRoot.querySelector(".active")?.dataset.value ?? "Not selected";
     const extras = [...multiRoot.querySelectorAll(".active")].map((item) => item.dataset.value);
     output.textContent = format({ primary, extras });
   };
@@ -17,8 +17,8 @@ export function createChoiceBuilder({ singleRoot, multiRoot, output, copyButton,
     render();
   });
   copyButton.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(output.textContent); status.textContent = "Скопировано."; }
-    catch { status.textContent = "Выдели текст и скопируй вручную."; }
+    try { await navigator.clipboard.writeText(output.textContent); status.textContent = "Copied."; }
+    catch { status.textContent = "Select the text and copy it manually."; }
   });
   render();
 }
