@@ -2,13 +2,14 @@
 
 Updated: 2026-12-05. Canonical development handoff.
 
-<!-- progress-state {"checkpoint":"20261205T112712160627Z-b8aab16df546","source_digest":"df8ffc712b5a2cf7dbf92abd6ef86c44ea24e6fa9a0edbfd4935f46cd392cbaa"} -->
+<!-- progress-state {"checkpoint":"20261205T112914730013Z-eadfb0d68f34","source_digest":"df8ffc712b5a2cf7dbf92abd6ef86c44ea24e6fa9a0edbfd4935f46cd392cbaa"} -->
 
 ## Current task
 
-Implemented and locally verified: local AI hardware, setup and maintenance
-services on the marketing home page and AI & Automation Lab. Ready to publish
-through the existing GitHub Pages pipeline.
+Completed and published: local AI hardware, setup and maintenance services on
+the marketing home page and AI & Automation Lab. Product commit
+`2e38ad7ce045f792aeb52e88faa613aae05e60f0`; existing Pages and both CI workflows
+completed successfully.
 
 ## Acceptance criteria
 
@@ -39,16 +40,18 @@ through the existing GitHub Pages pipeline.
 
 ## Next step
 
-Publish the verified source tree through the existing GitHub connection, confirm
-that main still matches the expected baseline, then inspect the resulting Pages
-and CI runs. Record their identifiers and final outcomes before handoff.
+No implementation work remains for this request. For further work fetch main and
+run `python scripts/progress.py resume`. If direct public access is investigated,
+check custom-domain availability separately; do not redeploy the identical source
+or change DNS solely because this environment could not open the domain.
 
 ## Blockers and questions
 
 - No content or implementation blocker. New service scope is individually quoted.
-- Direct browser loading of the custom domain initially returned
-  ERR_HTTP2_PROTOCOL_ERROR; supported local browser preview worked. Verify actual
-  Pages deployment and distinguish publication from direct custom-domain access.
+- Direct custom-domain browsing returned ERR_HTTP2_PROTOCOL_ERROR before and
+  after publication; an independent HTTP request returned 503. Supported preview
+  worked and Pages deployment succeeded. Direct public-domain rendering remains
+  unverified from this environment; no DNS/hosting configuration was changed.
 - Cloud business runtime/Render/Telegram state was not inspected in this task.
   Marketing publication does not establish a running Lead Engine service.
 
@@ -67,14 +70,25 @@ Current source: `df8ffc712b5a2cf7dbf92abd6ef86c44ea24e6fa9a0edbfd4935f46cd392cba
   375px equals scroll width on both pages. Home/detail grids collapse to one column.
   Mobile menu opens and closes when selecting the new local AI navigation item.
 - Engine behavior was not changed; local engine/tooling suites were not rerun.
-  Existing automatic CI will validate its configured checks on publication.
+  Published commit CI completed successfully: Development continuity run
+  `47514562918` and SynAirgy Lead Engine run `47514562968` (engine/site job).
+- GitHub Pages run `47514562218` completed successfully, including build, deploy
+  and report-build-status jobs. Published tree `b714497fe7af929a8284a16007128d06c45455c0`
+  exactly matches the reviewed local tree. This final handoff only changes status
+  and journal; the validated product source fingerprint remains unchanged.
 
 ## External operations
 
 - Repository: https://github.com/DaniilLaureanti/synairgy-ai-site
-- Working branch: `codex/local-ai-services`; baseline main `8343133f76e342344d71d5c48530cd3b30e68ed3`.
-- Pending: publish the reviewed tree to existing Pages source main; commit and run
-  IDs are not known yet. Use a compare-and-swap ref update, preserving other work.
+- Completed: compare-and-swap publication to main from baseline
+  `8343133f76e342344d71d5c48530cd3b30e68ed3` to product commit
+  `2e38ad7ce045f792aeb52e88faa613aae05e60f0`. Fetched main into a clean local checkout.
+- Completed Pages: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47514562218
+- Completed continuity CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47514562918
+- Completed engine/site CI: https://github.com/DaniilLaureanti/synairgy-ai-site/actions/runs/47514562968
+- No unresolved product publication operation. A following metadata-only handoff
+  commit may trigger ordinary CI/Pages on identical product sources; inspect by
+  its HEAD if needed rather than confusing it with the specifically verified runs.
 - No messages, new infrastructure, payments, DNS or commercial runtime changes.
 
 ## Business continuation after this task
